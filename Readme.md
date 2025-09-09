@@ -7,6 +7,8 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/FP-507](https://github.com/FP-507)
 
+- 👯 I’m looking to collaborate on creating Webpage with HTML5 and CSS3
+
 - 📫 How to reach me **fipizart@gmial.com**
 
 - ⚡ Fun fact **I´m excited for be a developer**
